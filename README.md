@@ -1,7 +1,7 @@
 # Ex.No.4 – Generate the Prompt and Evaluate for Advanced Prompting Techniques
 
-**DATE:** 07/08/2026  
-**REGISTER NUMBER:** 212223040138
+**Name:** Rakesh Kumar 
+**REGISTER NUMBER:** 212225060216
 
 ## Aim
 
